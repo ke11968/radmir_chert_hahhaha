@@ -1,0 +1,23 @@
+.footer {
+    background-color: #1e1e1e;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.footer__links {
+    display: flex;
+    gap: 15px;
+}
+
+
+.footer__link img {
+    height: 20px;
+    width: 20px;
+}
+
+.footer__link:hover {
+    transform: scale(1.1);
+}
